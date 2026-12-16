@@ -75,7 +75,6 @@ html, body {
 .blog-content p,
 .blog-content li {
   background-color: transparent !important;
-  color: inherit !important;
 }
 
 .blog-content {
@@ -133,7 +132,6 @@ html, body {
 .blog-content,
 .blog-content * {
   background-color: transparent !important;
-  color: inherit !important;
 }
 
 .blog-content p {
